@@ -15,4 +15,9 @@ As we know task is a an abstraction of unit of work to be performed. Task.Parall
 1. Parallel.for
 1. parallel.foreach 
 
+### * Parallel.Invoke
+
+
+
+
 
